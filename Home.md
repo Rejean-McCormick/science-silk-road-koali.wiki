@@ -1,7 +1,7 @@
 # Koali × China’s Science Silk Road
 ## Articulation, transition integrity, and cumulative scientific capability
 
-**Research wiki · Réjean McCormick (François Jourdain) · 2026-09-02**
+**Research wiki · Réjean McCormick· 2026-09-02**
 
 ---
 
